@@ -1,76 +1,54 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px" alt=""> I'm Kokkirala Revan Rao</h1>
-
-<p align="center">Final-year B.Tech CSE (AI & ML) at KMIT, Hyderabad · Backend & AI Engineer</p>
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Kokkirala Revan Rao</h1>
 
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 🎓 B.Tech CSE at KMIT, graduating in 2027
+- 🎓 Final-year B.Tech CSE (AI & ML) at KMIT, Hyderabad, graduating in 2027
 - 💡 I build backend systems and AI-powered applications
-- 🌱 Currently learning Go for production backend development
-- 🧩 Practising pattern-based DSA
+- 🌱 Building backends with Python and Node.js
 - 🎯 Looking for SDE-1 / Software Engineer roles
 
-## 🚀 Featured Projects
+## 📊 GitHub Stats
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=revanraok&theme=github-dark&mode=dark" alt="revanraok's GitHub Stats" width="49%" />
+  <img src="https://streak-stats.demolab.com/?user=revanraok&theme=nightowl&hide_border=true&cache_seconds=86400" alt="revanraok's GitHub Streak" width="49%" />
+</p>
 
-### [CodeNova 2.0](https://github.com/RevanRaoK/CodeNovaV2) (in development)
-Pull request review platform triggered by GitHub webhooks, designed around parallel security, performance and style agents over a code knowledge graph.
-
-`FastAPI` `Celery` `RabbitMQ` `PostgreSQL` `Neo4j` `Redis` `tree-sitter` `CrewAI` `OpenRouter` `React`
-
-### [rezoooo.me](https://github.com/RevanRaoK/Rezoooome) (in development)
-Resume analysis app that scores a resume against a job description, with matched and missing keywords and prioritised feedback.
-
-`Next.js` `FastAPI` `Neon Postgres` `pgvector` `ARQ + Redis` `Sentence Transformers` `OpenRouter` `Tesseract OCR`
-
-### [Transformer from Scratch](https://github.com/RevanRaoK/pytorch-transformer-from-scratch)
-GPT-style Transformer language model implemented in PyTorch.
-
-`Python` `PyTorch`
-
-### IntelliDoc
-Purchase invoice data extraction for Indian SMEs, from images and PDFs to a database and Excel export. Final-year major project, built by a team of five.
-
-`LayoutLM v3` `OCR` `Python`
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=revanraok&theme=github-dark&mode=dark" alt="Top Languages" />
+</p>
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=revanraok&theme=github-dark&mode=dark" alt="revanraok's Activity Graph" />
+</p>
 
 ## 🛠️ Languages & Tools
 
-**Languages**
+> ## Programming Languages
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="48" height="48" style="margin: 4px;" /></p>
 
-<p><img src="https://skillicons.dev/icons?i=java,python,cpp,c,js,ts" alt="Java, Python, C++, C, JavaScript, TypeScript" /></p>
+> ## Frontend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> </p>
 
-**Frameworks**
+> ## Backend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="FastAPI" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" alt="PyTorch" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rabbitmq/rabbitmq-original.svg" alt="RabbitMQ" width="48" height="48" style="margin: 4px;" /></p>
 
-<p><img src="https://skillicons.dev/icons?i=fastapi,pytorch,nodejs,express,react,nextjs,tailwind" alt="FastAPI, PyTorch, Node.js, Express, React, Next.js, Tailwind CSS" /></p>
+> ## Database
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/neo4j/neo4j-original.svg" alt="Neo4j" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/supabase/supabase-original.svg" alt="Supabase" width="48" height="48" style="margin: 4px;" /></p>
 
-**Data & Messaging**
+> ## DevOps & Cloud
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> </p>
 
-<p><img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,rabbitmq,supabase" alt="PostgreSQL, MongoDB, Redis, RabbitMQ, Supabase" /></p>
+> ## Tools
+<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="48" height="48" style="margin: 4px;" /></p>
 
-**Tools & Platforms**
+## 🚀 Featured Projects
 
-<p><img src="https://skillicons.dev/icons?i=docker,git,linux,vscode" alt="Docker, Git, Linux, VS Code" /></p>
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="./profile/stats.svg" alt="GitHub stats" height="170" />
-  <img src="./profile/langs.svg" alt="Top languages" height="170" />
-</p>
-<p align="center">
-  <img src="./profile/metrics.svg" alt="GitHub activity metrics" />
-</p>
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RevanRaoK/RevanRaoK/output/github-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/RevanRaoK/RevanRaoK/output/github-snake.svg" alt="Contribution snake animation" />
-  </picture>
-</p>
+- **[CodeNova 2.0](https://github.com/RevanRaoK/CodeNovaV2)** (in development): pull request review platform designed around security, performance and style agents over a code knowledge graph.
+- **[rezoooo.me](https://github.com/RevanRaoK/Rezoooome)** (in development): scores a resume against a job description, with keyword gaps and prioritised feedback.
+- **[Transformer from Scratch](https://github.com/RevanRaoK/pytorch-transformer-from-scratch)**: GPT-style language model in PyTorch.
+- **IntelliDoc**: purchase invoice data extraction for Indian SMEs, built by a team of five as a final-year major project.
 
 ## 🔗 Connect with Me
-<p align="center">
-  <a href="https://www.linkedin.com/in/revan-rao-kokkirala">LinkedIn</a> ·
-  <a href="mailto:kokkiralarevan2005@gmail.com">Email</a> ·
-  <a href="https://huggingface.co/RevanRaoK">Hugging Face</a> ·
-  <a href="https://www.kaggle.com/revankokkirala">Kaggle</a>
-</p>
+<p align="center"><a href="https://www.linkedin.com/in/revan-rao-kokkirala" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:kokkiralarevan2005@gmail.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
+
+<p align="center"><a href="https://huggingface.co/RevanRaoK">Hugging Face</a> · <a href="https://www.kaggle.com/revankokkirala">Kaggle</a></p>
